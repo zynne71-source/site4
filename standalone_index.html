@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorindo com Cristo - 30+ Páginas Bíblicas</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Fredoka:wght@400;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #F4821A;
+            --secondary: #4A9FD4;
+            --accent: #4A235A;
+            --highlight: #FFD93D;
+            --bg-paper: #FDFAF2;
+            --text: #2D2D2D;
+            --font-fredoka: 'Fredoka', cursive;
+            --font-nunito: 'Nunito', sans-serif;
+            --font-caveat: 'Caveat', cursive;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-nunito);
+            background-color: var(--bg-paper);
+            color: var(--text);
+            line-height: 1.5;
+            background-image:
+                linear-gradient(rgba(180, 210, 255, 0.35) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(180, 210, 255, 0.35) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .notebook-margin {
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .notebook-margin::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 30px;
+            height: 100%;
+            width: 1.5px;
+            background-color: var(--primary);
+            opacity: 0.2;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        @media (min-width: 640px) {
+            .notebook-margin::before {
+                left: 60px;
+                opacity: 0.3;
+            }
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .pulse-btn {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .notebook-card {
+            background-color: white;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+            border: 2px dashed #D1D5DB;
+            position: relative;
+            border-radius: 4px;
+        }
+
+        .selection-highlight::selection {
+            background-color: var(--highlight);
+            color: var(--accent);
+        }
+
+        /* Urgency Bar */
+        .urgency-bar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: var(--primary);
+            color: white;
+            padding: 0.5rem 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .urgency-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-fredoka);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-size: 0.75rem;
+        }
+
+        @media (min-width: 640px) {
+            .urgency-content { font-size: 1rem; }
+        }
+
+        /* Hero */
+        .hero {
+            padding-top: 5rem;
+            padding-bottom: 3rem;
+            text-align: center;
+        }
+
+        .badge-hero {
+            display: inline-block;
+            background-color: var(--highlight);
+            color: var(--accent);
+            font-family: var(--font-caveat);
+            font-size: 1.125rem;
+            padding: 0.25rem 1rem;
+            border-radius: 2px;
+            margin-bottom: 1.5rem;
+            transform: rotate(-2deg);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            border: 1px solid rgba(74, 35, 90, 0.1);
+        }
+
+        @media (min-width: 640px) {
+            .badge-hero { font-size: 1.5rem; }
+        }
+
+        h1 {
+            font-family: var(--font-fredoka);
+            font-size: 1.875rem;
+            color: var(--accent);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        @media (min-width: 640px) {
+            h1 { font-size: 3.75rem; }
+        }
+
+        .hero-subtitle {
+            font-size: 1rem;
+            color: #4B5563;
+            margin-bottom: 2.5rem;
+            max-width: 42rem;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: bold;
+            border-bottom: 2px dashed rgba(74, 159, 212, 0.3);
+            padding-bottom: 0.5rem;
+        }
+
+        @media (min-width: 640px) {
+            .hero-subtitle { font-size: 1.25rem; }
+        }
+
+        .hero-mockup {
+            max-width: 28rem;
+            margin: 0 auto 2.5rem;
+            padding: 0 1rem;
+        }
+
+        .hero-mockup img {
+            width: 100%;
+            height: auto;
+            filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.15));
+            transform: rotate(-1deg);
+        }
+
+        .cta-main {
+            background-color: var(--primary);
+            color: white;
+            font-family: var(--font-fredoka);
+            font-size: 1.25rem;
+            padding: 1.25rem 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 6px 0 0 #a85a12;
+            width: 100%;
+        }
+
+        .cta-main:active {
+            transform: translateY(6px);
+            box-shadow: none;
+        }
+
+        @media (min-width: 640px) {
+            .cta-main { font-size: 1.875rem; width: auto; }
+        }
+
+        .trust-badges {
+            margin-top: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #6B7280;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .trust-badges span {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        /* Stats */
+        .stats {
+            padding: 2rem 0;
+            background-color: rgba(249, 250, 251, 0.5);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+            max-width: 56rem;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 640px) {
+            .stats-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .stat-box {
+            padding: 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .stat-box .number { font-family: var(--font-fredoka); font-size: 1.5rem; }
+        .stat-box .label { font-weight: bold; font-size: 0.875rem; }
+
+        /* Benefits */
+        .benefits {
+            padding: 5rem 1.5rem;
+            background-color: white;
+            position: relative;
+        }
+
+        .benefits-grid-bg {
+            position: absolute;
+            inset: 0;
+            opacity: 0.1;
+            pointer-events: none;
+            background-image: 
+                linear-gradient(rgba(180, 210, 255, 1) 1px, transparent 1px), 
+                linear-gradient(90deg, rgba(180, 210, 255, 1) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        .benefits-content {
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 10;
+        }
+
+        .section-header { text-align: center; margin-bottom: 3rem; }
+        .section-header h2 { font-family: var(--font-fredoka); font-size: 1.875rem; color: var(--accent); margin-bottom: 0.5rem; }
+        .section-header p { font-size: 0.875rem; color: #888; }
+
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem 0;
+            border-bottom: 1px dotted #E0E0E0;
+            opacity: 0;
+            transform: translateX(-25px);
+            transition: all 0.5s ease-out;
+        }
+
+        .benefit-item.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .benefit-item:last-child { border-bottom: none; }
+
+        .benefit-icon {
+            flex-shrink: 0;
+            width: 2.75rem;
+            height: 2.75rem;
+            background-color: #F4821A;
+            border-radius: 9999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .benefit-info { padding-top: 0.25rem; }
+        .benefit-title-row { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem; }
+        .benefit-info h4 { font-weight: 800; font-size: 1rem; color: #2D2D2D; }
+        .benefit-info p { font-size: 0.8125rem; color: #888; line-height: 1.6; }
+
+        .post-it {
+            margin-top: 3rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .post-it-box {
+            background-color: #FFD93D;
+            padding: 1.5rem;
+            border-radius: 2px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transform: rotate(-1deg);
+            max-width: 100%;
+        }
+
+        .post-it-box p {
+            font-weight: bold;
+            font-size: 0.9375rem;
+            color: var(--accent);
+            text-align: center;
+        }
+
+        /* Bonuses */
+        .bonus-section { padding: 4rem 1.5rem; }
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            max-width: 1152px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 640px) { .bonus-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 1024px) { .bonus-grid { grid-template-columns: repeat(3, 1fr); } }
+
+        .bonus-card {
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .capa-bonus {
+            width: 100%;
+            aspect-ratio: 1 / 1.4;
+            border: 2px dashed #D1D5DB;
+            border-radius: 4px;
+            overflow: hidden;
+            background-color: #F3F4F6;
+            display: flex;
+            items-center: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+
+        .capa-bonus img { width: 100%; height: 100%; object-fit: contain; }
+        .bonus-badge { font-family: var(--font-caveat); font-size: 1.125rem; font-weight: bold; padding: 0.125rem 0.75rem; border-radius: 9999px; color: white; margin-bottom: 0.25rem; }
+        .bonus-card h3 { font-family: var(--font-fredoka); font-size: 1.25rem; color: var(--accent); margin-bottom: 0.5rem; }
+        .bonus-card p { font-size: 0.875rem; color: #4B5563; }
+
+        /* Testimonials */
+        .testimonials { padding: 5rem 1.5rem; background-color: white; position: relative; }
+        .testimonial-img-wrapper {
+            position: relative;
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 4px solid white;
+            transform: rotate(-0.5deg);
+            max-width: 56rem;
+            margin: 0 auto;
+        }
+
+        .testimonial-img-wrapper img { width: 100%; display: block; }
+        
+        /* Text Testimonials */
+        .text-testimonials { padding: 4rem 1.5rem; background-color: var(--bg-paper); position: relative; }
+        .testimonials-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; max-width: 1152px; margin: 0 auto; position: relative; z-index: 10; }
+        @media (min-width: 768px) { .testimonials-grid { grid-template-columns: repeat(3, 1fr); } }
+        
+        .testimonial-card { 
+            background: white; 
+            padding: 2.5rem; 
+            border-radius: 1.5rem; 
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); 
+            border-bottom: 4px solid rgba(244,130,26,0.2); 
+            display: flex; 
+            flex-direction: column; 
+            height: 100%;
+        }
+        .stars { display: flex; gap: 0.25rem; margin-bottom: 1.5rem; color: var(--highlight); }
+        .testimonial-text { font-family: var(--font-nunito); font-style: italic; font-size: 1.125rem; color: var(--accent); margin-bottom: 2rem; flex-grow: 1; line-height: 1.6; }
+        .testimonial-author { display: flex; items-center: center; gap: 0.75rem; }
+        .author-avatar { width: 2.5rem; height: 2.5rem; background: rgba(74, 159, 212, 0.2); color: var(--secondary); border-radius: 9999px; display: flex; items-center: center; justify-content: center; font-family: var(--font-fredoka); font-weight: bold; }
+        .author-name { font-family: var(--font-fredoka); color: var(--accent); font-size: 1rem; }
+
+        /* Pricing */
+        .pricing { padding: 4rem 1rem; background-color: var(--accent); position: relative; overflow: hidden; color: white; text-align: center; }
+        .pricing-grid-bg {
+            position: absolute;
+            inset: 0;
+            opacity: 0.1;
+            pointer-events: none;
+            background-image: 
+                linear-gradient(rgba(180, 210, 255, 1) 1px, transparent 1px), 
+                linear-gradient(90deg, rgba(180, 210, 255, 1) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        .pricing-content { max-width: 64rem; margin: 0 auto; position: relative; z-index: 10; padding: 0 1rem; }
+        .pricing h2 { font-family: var(--font-fredoka); font-size: 2.25rem; color: var(--highlight); margin-bottom: 1rem; }
+        
+        .pricing-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-top: 3rem; text-align: left; }
+        @media (min-width: 768px) { .pricing-grid { grid-template-columns: 1fr 1fr; } }
+
+        .plan-card { background: white; border-radius: 1.5rem; padding: 2.5rem; color: var(--accent); position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); border: 4px solid white; transition: transform 0.3s ease; }
+        .plan-card:hover { transform: translateY(-5px); }
+        .plan-card.popular { border-color: var(--primary); box-shadow: 0 20px 50px rgba(244,130,26,0.3); overflow: hidden; }
+        .plan-card.popular:hover { transform: translateY(-8px); }
+
+        .popular-badge { position: absolute; top: 0; right: 0; background: var(--primary); color: white; font-family: var(--font-fredoka); padding: 0.25rem 1.5rem; transform: rotate(45deg) translate(2.2rem, 1.25rem); font-size: 0.875rem; width: 10rem; }
+
+        .plan-name { font-family: var(--font-fredoka); font-size: 1.5rem; margin-bottom: 0.5rem; }
+        .plan-card.popular .plan-name { color: var(--primary); }
+        .plan-subtitle { font-size: 0.875rem; font-weight: bold; color: #6B7280; margin-bottom: 1.5rem; }
+        .plan-card.popular .plan-subtitle { color: var(--accent); text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.1em; }
+
+        .plan-price-box { margin-bottom: 2rem; }
+        .plan-price-label { font-size: 1.125rem; font-weight: 500; }
+        .plan-price { font-family: var(--font-fredoka); font-size: 3rem; line-height: 1; }
+        .plan-card.popular .plan-price { font-size: 3.75rem; color: var(--primary); }
+
+        .plan-features { list-style: none; padding: 0; margin: 0 0 2.5rem 0; width: 100%; font-size: 0.875rem; }
+        .plan-features li { display: flex; items-center: flex-start; gap: 0.5rem; margin-bottom: 1rem; text-align: left; }
+        .plan-features li svg { flex-shrink: 0; margin-top: 2px; }
+        .plan-features li.disabled { opacity: 0.3; text-decoration: line-through; }
+
+        .btn-plan { width: 100%; padding: 1rem; border-radius: 0.75rem; font-family: var(--font-fredoka); font-size: 1.25rem; text-transform: uppercase; transition: all 0.3s ease; display: inline-block; text-decoration: none; }
+        .btn-plan-basic { background: #E5E7EB; color: #4B5563; }
+        .btn-plan-popular { background: var(--primary); color: white; box-shadow: 0 6px 0 0 #a85a12; }
+        .btn-plan-popular:active { transform: translateY(2px); box-shadow: 0 4px 0 0 #a85a12; }
+
+        /* Warranty */
+        .warranty { padding: 4rem 1.5rem; }
+        .warranty-card { max-width: 48rem; margin: 0 auto; padding: 2.5rem; position: relative; }
+        .folded-corner { position: absolute; top: 0; right: 0; width: 3rem; height: 3rem; background-color: var(--bg-paper); border-left: 1px solid #D1D5DB; border-bottom: 1px solid #D1D5DB; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+        .warranty-content { display: flex; flex-direction: column; align-items: center; text-align: center; }
+        .warranty-content h2 { font-family: var(--font-fredoka); font-size: 1.875rem; color: var(--accent); margin-bottom: 1rem; }
+        .warranty-content p { font-size: 1.125rem; color: #4B5563; }
+
+        /* FAQ */
+        .faq { padding: 4rem 1.5rem; background-color: rgba(255, 255, 255, 0.3); }
+        .faq-content { max-width: 42rem; margin: 0 auto; }
+        .faq-item { border-bottom: 1px solid #E5E7EB; padding: 1rem 0; }
+        .faq-question { display: flex; justify-content: space-between; align-items: center; width: 100%; cursor: pointer; background: none; border: none; font-family: var(--font-fredoka); font-size: 1.125rem; color: var(--accent); text-align: left; }
+        .faq-answer { display: none; margin-top: 0.5rem; font-size: 1rem; color: #4B5563; padding-right: 2rem; }
+        .faq-item.active .faq-answer { display: block; }
+        .faq-icon { transition: transform 0.3s ease; }
+        .faq-item.active .faq-icon { transform: rotate(180deg); }
+
+        /* Footer */
+        .footer-cta { padding: 5rem 1.5rem; background-color: var(--primary); color: white; text-align: center; }
+        .footer-cta h2 { font-family: var(--font-fredoka); font-size: 2.25rem; margin-bottom: 1rem; }
+        @media (min-width: 640px) { .footer-cta h2 { font-size: 3.75rem; } }
+        .footer-cta p { font-size: 1.25rem; opacity: 0.9; margin-bottom: 2.5rem; }
+        .btn-final { background-color: var(--accent); color: white; font-family: var(--font-fredoka); padding: 1.25rem 3rem; border-radius: 9999px; font-size: 1.25rem; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); display: inline-flex; align-items: center; gap: 0.5rem; }
+        @media (min-width: 640px) { .btn-final { font-size: 1.5rem; } }
+        .footer-bottom { margin-top: 5rem; padding-top: 2rem; border-top: 1px solid rgba(255, 255, 255, 0.2); opacity: 0.7; }
+        .footer-love { display: flex; align-items: center; justify-content: center; gap: 0.5rem; font-family: var(--font-caveat); font-size: 1.5rem; }
+
+        /* Sales Notifications */
+        .sales-notif {
+            position: fixed;
+            bottom: 1rem;
+            left: 1rem;
+            z-index: 9999;
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            border: 1px solid #F3F4F6;
+            max-width: 320px;
+            transform: translateX(-120%);
+            transition: transform 0.5s ease-out;
+            pointer-events: auto;
+        }
+        @media (min-width: 640px) { .sales-notif { bottom: 2rem; left: 2rem; } }
+        .sales-notif.active { transform: translateX(0); }
+        .notif-icon-circle { width: 3rem; height: 3rem; border-radius: 9999px; background: rgba(74, 159, 212, 0.1); display: flex; align-items: center; justify-content: center; position: relative; border: 1px solid rgba(74, 159, 212, 0.2); }
+        .ping { position: absolute; top: -0.25rem; right: -0.25rem; height: 0.75rem; width: 0.75rem; background: #2ecc71; border-radius: 9999px; animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite; }
+        @keyframes ping { 75%, 100% { transform: scale(2); opacity: 0; } }
+        .notif-info { min-width: 0; }
+        .notif-name-row { display: flex; align-items: center; gap: 0.375rem; margin-bottom: 0.125rem; }
+        .notif-name { font-weight: bold; font-size: 0.875rem; color: var(--accent); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .notif-text { font-size: 0.75rem; color: #4B5563; }
+        .notif-time-row { display: flex; align-items: center; gap: 0.25rem; margin-top: 0.25rem; font-size: 10px; color: #9CA3AF; font-weight: bold; text-transform: uppercase; letter-spacing: 0.05em; }
+        .notif-close { position: absolute; top: -0.5rem; right: -0.5rem; background: white; width: 1.5rem; height: 1.5rem; border-radius: 9999px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); display: flex; align-items: center; justify-content: center; font-size: 1rem; color: #9CA3AF; border: 1px solid #F3F4F6; cursor: pointer; }
+
+        /* Spriral & Clips */
+        .spirals { display: flex; justify-content: space-between; padding: 0 1rem; position: absolute; top: 1rem; left: 0; width: 100%; pointer-events: none; opacity: 0.3; z-index: 10; }
+        @media (min-width: 640px) { .spirals { padding: 0 2rem; } }
+        .spiral-hole { width: 0.75rem; height: 0.75rem; border-radius: 9999px; border: 2px solid #9CA3AF; background: var(--bg-paper); box-shadow: inset 0 2px 4px rgba(0,0,0,0.06); }
+        @media (min-width: 640px) { .spiral-hole { width: 1rem; height: 1rem; } }
+
+        /* Animation utilities */
+        .fade-in-up { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .fade-in-up.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="selection-highlight">
+    <!-- SALES NOTIFICATION -->
+    <div id="sales-notif" class="sales-notif">
+        <button class="notif-close" onclick="closeNotif()">×</button>
+        <div class="notif-icon-circle">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#2ecc71" stroke="#4A9FD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            <span class="ping"></span>
+        </div>
+        <div class="notif-info">
+            <div class="notif-name-row">
+                <span id="notif-name" class="notif-name">Ana S. de São Paulo, SP</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4A9FD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            </div>
+            <p class="notif-text">Adquiriu o <strong>Colorindo com Cristo</strong></p>
+            <div class="notif-time-row">
+                <span id="notif-time">há 1 minuto</span>
+                <span style="width:4px;height:4px;border-radius:50%;background:#D1D5DB;"></span>
+                <span style="color:#4A9FD4;">Compra Verificada</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- URGENCY BAR -->
+    <div class="urgency-bar">
+        <div class="container">
+            <div class="urgency-content">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="animation: pulse 1s infinite;"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <span>⚡ Oferta por tempo limitado: A partir de 137MT! (<span id="countdown">10:00</span>)</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="notebook-margin" style="padding-top: 3.5rem;">
+        <!-- HERO -->
+        <section class="hero container">
+            <div class="spirals">
+                <div class="spiral-hole"></div><div class="spiral-hole"></div><div class="spiral-hole"></div><div class="spiral-hole"></div><div class="spiral-hole"></div><div class="spiral-hole"></div><div class="spiral-hole"></div><div class="spiral-hole"></div>
+            </div>
+            
+            <svg style="position:absolute;top:5rem;right:1rem;z-index:20;transform:rotate(45deg);opacity:0.5;" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.51a2 2 0 0 1-2.83-2.83l8.49-8.48"></path></svg>
+
+            <div class="badge-hero">✝ Para crianças de 3 a 10 anos</div>
+            <h1>Seu filho vai amar colorir enquanto aprende sobre Jesus</h1>
+            <p class="hero-subtitle">30+ páginas bíblicas • Imprima quantas vezes quiser • Acesso imediato</p>
+
+            <div class="hero-mockup fade-in-up" onclick="void(0)">
+                <img src="https://i.imgur.com/A2QSNXC.png" alt="Mockup Colorindo com Cristo" referrerpolicy="no-referrer">
+            </div>
+
+            <div style="padding: 0 1rem;">
+                <a href="#comprar" class="btn cta-main pulse-btn">QUERO MEU ACESSO AGORA →</a>
+            </div>
+
+            <div class="trust-badges">
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> Pagamento seguro</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg> PDF imediato</span>
+                <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="m12 7 0 5 3 3"></path></svg> 7 dias de garantia</span>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box notebook-card" style="background-color:var(--highlight); transform:rotate(-1deg);">
+                        <span class="number" style="color:var(--accent);">30+</span>
+                        <span class="label">Páginas para colorir</span>
+                    </div>
+                    <div class="stat-box notebook-card" style="background-color:var(--secondary); transform:rotate(1deg); color:white; border-color:rgba(255,255,255,0.3);">
+                        <span class="number">500+</span>
+                        <span class="label">Famílias abençoadas</span>
+                    </div>
+                    <div class="stat-box notebook-card" style="background-color:var(--primary); transform:rotate(-0.5deg); color:white; border-color:rgba(255,255,255,0.3);">
+                        <span class="number">⭐ 4.9</span>
+                        <span class="label">Avaliação média</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENEFITS -->
+        <section class="benefits">
+            <div class="benefits-grid-bg"></div>
+            <div class="benefits-content">
+                <div class="section-header">
+                    <h2>O que seu filho vai ganhar com isso ✨</h2>
+                    <p>Muito mais do que colorir — é crescer na fé</p>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">🎨</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Desenvolve a coordenação motora</h4>
+                        </div>
+                        <p>Colorir treina a precisão dos movimentos das mãos</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">📖</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Aprende as histórias da Bíblia de forma natural</h4>
+                        </div>
+                        <p>Cada página conta uma história — Noé, Davi, Daniel e muito mais</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">🧠</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Estimula a concentração e o foco</h4>
+                        </div>
+                        <p>Colorir é uma das melhores atividades para acalmar e focar crianças agitadas</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">🙏</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Cria o hábito de se aproximar de Deus</h4>
+                        </div>
+                        <p>Com o versículo em cada página, a Palavra entra de forma leve e divertida</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">📵</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Substitui o tempo de tela de forma saudável</h4>
+                        </div>
+                        <p>Uma atividade offline que prende a atenção sem culpa</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">❤️</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Fortalece o vínculo entre mãe e filho</h4>
+                        </div>
+                        <p>Colorir juntos cria memórias afetivas e abre espaço para conversas sobre fé</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">🖨️</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Imprima quantas vezes quiser</h4>
+                        </div>
+                        <p>Sem limite de uso — imprima, reuse e compartilhe com outras famílias</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">✝️</div>
+                    <div class="benefit-info">
+                        <div class="benefit-title-row">
+                            <span style="color:#1E8449;font-size:1rem;">✅</span>
+                            <h4>Planta a fé desde cedo</h4>
+                        </div>
+                        <p>Crianças que aprendem sobre Jesus cedo carregam isso para a vida toda</p>
+                    </div>
+                </div>
+
+                <div class="post-it">
+                    <div class="post-it-box">
+                        <p>Tudo isso a partir de 137MT</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BONUSES -->
+        <section class="bonus-section" id="bonus">
+            <div class="container">
+                <div class="section-header" style="margin-bottom:3rem;">
+                    <h2 style="font-size:2rem;">Veja tudo que você leva 👇</h2>
+                    <div style="width:10rem;height:0.25rem;background:var(--highlight);margin:0 auto;border-radius:99px;"></div>
+                </div>
+
+                <div class="bonus-grid">
+                    <div class="bonus-card notebook-card" style="transform:rotate(-1deg);">
+                        <div class="capa-bonus"><img src="https://i.imgur.com/SwD7yJW.png" alt="Bônus 1" referrerpolicy="no-referrer"></div>
+                        <span class="bonus-badge" style="background:#FFD93D;">BÔNUS 1 — GRÁTIS</span>
+                        <h3>Atividades Cristãs Extra</h3>
+                        <p>Passatempos e jogos com ensinamentos bíblicos</p>
+                    </div>
+                    <div class="bonus-card notebook-card" style="transform:rotate(1.5deg);">
+                        <div class="capa-bonus"><img src="https://i.imgur.com/3Eg86ZB.png" alt="Bônus 2" referrerpolicy="no-referrer"></div>
+                        <span class="bonus-badge" style="background:#2ecc71;">BÔNUS 2 — GRÁTIS</span>
+                        <h3>Orações para Crianças</h3>
+                        <p>Orações simples para seu filho falar com Deus</p>
+                    </div>
+                    <div class="bonus-card notebook-card" style="transform:rotate(-2deg);">
+                        <div class="capa-bonus"><img src="https://i.imgur.com/O0aFbUF.png" alt="Bônus 3" referrerpolicy="no-referrer"></div>
+                        <span class="bonus-badge" style="background:#4A9FD4;">BÔNUS 3 — GRÁTIS</span>
+                        <h3>Cartões Bíblicos</h3>
+                        <p>Versículos ilustrados para decorar e memorizar</p>
+                    </div>
+                    <div class="bonus-card notebook-card" style="transform:rotate(1deg); grid-column: auto;">
+                        <div class="capa-bonus"><img src="https://i.imgur.com/KEbXxn7.png" alt="Bônus 4" referrerpolicy="no-referrer"></div>
+                        <span class="bonus-badge" style="background:#F4821A;">BÔNUS 4 — GRÁTIS</span>
+                        <h3>Devocional 5 Semanas</h3>
+                        <p>Plano devocional familiar com atividades semanais</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEXT TESTIMONIALS -->
+        <section class="text-testimonials">
+            <div class="container">
+                <div class="section-header" style="margin-bottom:4rem;">
+                    <h2>O que as mamães estão dizendo 💬</h2>
+                    <p style="font-weight:bold;color:#6B7280;font-size:1.125rem;">Relatos reais de famílias que transformaram o tempo dos seus pequenos!</p>
+                </div>
+                <div class="testimonials-grid">
+                    <!-- D1 -->
+                    <div class="testimonial-card fade-in-up">
+                        <div class="stars text-highlight">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <p class="testimonial-text">"Eu não acreditava que algo tão simples ia funcionar. O meu filho de 6 anos largou o telemóvel e ficou a tarde toda a colorir. Até me chamou para ver o desenho do Jesus. Chorei de alegria!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.imgur.com/uQy2ucH.jpeg" alt="Celeste Zefanias" class="author-avatar" style="object-fit:cover;" referrerpolicy="no-referrer">
+                            <span class="author-name">Celeste Zefanias</span>
+                        </div>
+                    </div>
+
+                    <!-- D2 -->
+                    <div class="testimonial-card fade-in-up">
+                        <div class="stars text-highlight">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <p class="testimonial-text">"Comprei por 149 meticais e valeu muito mais do que isso. As páginas são lindas e a minha filha já sabe contar a história de Noé porque coloriu o barco. É educação e fé"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.imgur.com/gom8zNS.jpeg" alt="Cacilda Chivale" class="author-avatar" style="object-fit:cover;" referrerpolicy="no-referrer">
+                            <span class="author-name">Cacilda Chivale</span>
+                        </div>
+                    </div>
+
+                    <!-- D3 -->
+                    <div class="testimonial-card fade-in-up">
+                        <div class="stars text-highlight">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <p class="testimonial-text">"A minha preocupação era sempre o tempo de ecrã. Desde que baixei o Colorindo com Cristo, a Beatriz pede ela mesma para colorir antes de dormir. Que bênção de produto!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.imgur.com/Y36i13t.jpeg" alt="Esperança Vilankulo" class="author-avatar" style="object-fit:cover;" referrerpolicy="no-referrer">
+                            <span class="author-name">Esperança Vilankulo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="pricing" id="comprar">
+            <div class="pricing-grid-bg"></div>
+            <div class="pricing-content">
+                <h2>Escolha o seu plano</h2>
+                <p style="opacity:0.8;font-size:1.125rem;">Acesso imediato no seu e-mail após a confirmação</p>
+
+                <div class="pricing-grid">
+                    <!-- PLANO BÁSICO -->
+                    <div class="plan-card">
+                        <h3 class="plan-name">Plano Básico</h3>
+                        <p class="plan-subtitle">Essencial para começar</p>
+                        
+                        <div class="plan-price-box">
+                            <span class="plan-price-label">apenas</span>
+                            <div class="plan-price">137MT</div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>30+ páginas bíblicas para colorir</span>
+                            </li>
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Acesso imediato em PDF</span>
+                            </li>
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Pode imprimir quantas vezes quiser</span>
+                            </li>
+                            <li class="disabled">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                <span>Todos os 4 Bônus Exclusivos</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://checkout.escalepay.com/3732823" class="btn-plan btn-plan-basic">ESCOLHER BÁSICO</a>
+                    </div>
+
+                    <!-- PLANO POPULAR -->
+                    <div class="plan-card popular">
+                        <div class="popular-badge">POPULAR</div>
+                        <h3 class="plan-name">Plano Popular ✨</h3>
+                        <p class="plan-subtitle">A experiência completa</p>
+                        
+                        <div class="plan-price-box">
+                            <span class="plan-price-label">apenas</span>
+                            <div class="plan-price">149MT</div>
+                        </div>
+
+                        <ul class="plan-features" style="color:var(--accent);">
+                            <li style="font-weight:bold;">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>30+ páginas bíblicas para colorir</span>
+                            </li>
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Bônus 1: Atividades Cristãs Extra</span>
+                            </li>
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Bônus 2: Orações para Crianças</span>
+                            </li>
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Bônus 3: Cartões Bíblicos</span>
+                            </li>
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Bônus 4: Devocional 5 Semanas</span>
+                            </li>
+                            <li style="font-weight:bold;color:var(--primary);">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Suporte VIP e Atualizações</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://checkout.escalepay.com/3706861" class="btn-plan btn-plan-popular pulse-btn">GARANTIR PLANO POPULAR →</a>
+                        <p style="margin-top:1rem;font-family:var(--font-caveat);font-size:1.5rem;color:var(--primary);font-weight:bold;background:rgba(244,130,26,0.1);padding:0.25rem 1rem;border-radius:99px;">Menos de 12MT de diferença!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WARRANTY -->
+        <section class="warranty">
+            <div class="warranty-card notebook-card">
+                <div class="folded-corner"></div>
+                <div class="warranty-content">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#4A9FD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:1.5rem;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    <h2>Garantia de 7 dias</h2>
+                    <p>Se não gostar por qualquer motivo, devolvemos 100% do seu dinheiro. Sem burocracia e sem perguntas. O risco é todo meu.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq">
+            <div class="faq-content">
+                <h2 style="font-family:var(--font-fredoka);font-size:1.875rem;color:var(--accent);text-align:center;margin-bottom:2.5rem;">Dúvidas Frequentes</h2>
+                <div id="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Para qual idade é indicado?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-answer">É perfeito para crianças de 3 a 10 anos. As atividades variam em dificuldade para acompanhar o crescimento do seu filho!</div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Como recebo o produto?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-answer">Na hora! Logo após a confirmação do pagamento, você receberá um e-mail com o link para baixar o seu PDF.</div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Posso imprimir várias vezes?</span>
+                            <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <div class="faq-answer">Sim! O arquivo é seu para sempre. Você pode imprimir quantas vezes quiser para os seus filhos ou para atividades na igreja.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER CTA -->
+        <section class="footer-cta">
+            <h2>Não deixa pra depois.</h2>
+            <p>A partir de 137MT agora. Acesso imediato no seu e-mail.</p>
+            <a href="#comprar" class="btn btn-final">
+                GARANTIR MINHA CÓPIA 
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+            </a>
+
+            <div class="footer-bottom">
+                <div class="footer-love">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>
+                    Feito com amor para famílias cristãs
+                </div>
+                <p style="margin-top:1rem;font-size:0.875rem;">© 2026 Colorindo com Cristo. Todos os direitos reservados.</p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // COUNTDOWN TIMER
+        let timeLeft = 600;
+        const countdownEl = document.getElementById('countdown');
+        setInterval(() => {
+            if (timeLeft > 0) {
+                timeLeft--;
+                const mins = Math.floor(timeLeft / 60);
+                const secs = timeLeft % 60;
+                countdownEl.innerText = `${mins}:${secs.toString().padStart(2, '0')}`;
+            }
+        }, 1000);
+
+        // FAQ ACCORDION
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                // Close all
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                
+                // Toggle clicked
+                if (!isActive) item.classList.add('active');
+            });
+        });
+
+        // SALES NOTIFICATIONS
+        const vendasData = [
+            { nome: "Ana S.", cidade: "São Paulo, SP", tempo: "há 1 minuto" },
+            { nome: "Carla M.", cidade: "Belo Horizonte, MG", tempo: "há 2 minutos" },
+            { nome: "Fernanda R.", cidade: "Curitiba, PR", tempo: "há 3 minutos" },
+            { nome: "Juliana C.", cidade: "Salvador, BA", tempo: "há 1 minuto" },
+            { nome: "Patrícia O.", cidade: "Fortaleza, CE", tempo: "há 4 minutos" },
+            { nome: "Mariana L.", cidade: "Recife, PE", tempo: "há 2 minutos" },
+            { nome: "Rosana F.", cidade: "Manaus, AM", tempo: "há 5 minutos" },
+            { nome: "Maria T.", cidade: "Brasília, DF", tempo: "há 1 minuto" }
+        ];
+
+        const notifEl = document.getElementById('sales-notif');
+        const notifNameEl = document.getElementById('notif-name');
+        const notifTimeEl = document.getElementById('notif-time');
+
+        function showNotification() {
+            const venda = vendasData[Math.floor(Math.random() * vendasData.length)];
+            notifNameEl.innerText = `${venda.nome} de ${venda.cidade}`;
+            notifTimeEl.innerText = venda.tempo;
+            
+            notifEl.classList.add('active');
+            
+            setTimeout(() => {
+                notifEl.classList.remove('active');
+                scheduleNext();
+            }, 5000);
+        }
+
+        function scheduleNext() {
+            const delay = Math.floor(Math.random() * (15000 - 8000 + 1)) + 8000;
+            setTimeout(showNotification, delay);
+        }
+
+        function closeNotif() {
+            notifEl.classList.remove('active');
+        }
+
+        setTimeout(showNotification, 3000);
+
+        // INTERSECTION OBSERVER FOR ANIMATIONS
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.benefit-item, .fade-in-up').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
